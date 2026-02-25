@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- QUESTION A -->
+        <TextView
+            android:id="@+id/tvQ1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="A. How would you rate the overall quality of education at this college?"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <RadioGroup
+            android:id="@+id/rgQ1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintTop_toBottomOf="@id/tvQ1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <RadioButton android:text="Excellent"/>
+            <RadioButton android:text="Good"/>
+            <RadioButton android:text="Average"/>
+            <RadioButton android:text="Poor"/>
+        </RadioGroup>
+
+        <!-- QUESTION B -->
+        <TextView
+            android:id="@+id/tvQ2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="B. How accessible are college resources?"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/rgQ1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <RadioGroup
+            android:id="@+id/rgQ2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintTop_toBottomOf="@id/tvQ2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <RadioButton android:text="Very Accessible"/>
+            <RadioButton android:text="Accessible"/>
+            <RadioButton android:text="Somewhat Accessible"/>
+            <RadioButton android:text="Not Accessible"/>
+        </RadioGroup>
+
+        <!-- QUESTION C -->
+        <TextView
+            android:id="@+id/tvQ3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="C. Do instructors encourage critical thinking and student participation?"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/rgQ2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <RadioGroup
+            android:id="@+id/rgQ3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintTop_toBottomOf="@id/tvQ3"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <RadioButton android:text="Yes"/>
+            <RadioButton android:text="Sometimes"/>
+            <RadioButton android:text="No"/>
+        </RadioGroup>
+
+        <!-- QUESTION D -->
+        <TextView
+            android:id="@+id/tvQ4"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="D. Are assessments fair and aligned with what's taught?"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/rgQ3"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <RadioGroup
+            android:id="@+id/rgQ4"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintTop_toBottomOf="@id/tvQ4"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <RadioButton android:text="Yes"/>
+            <RadioButton android:text="Sometimes"/>
+            <RadioButton android:text="No"/>
+        </RadioGroup>
+
+        <!-- QUESTION E -->
+        <TextView
+            android:id="@+id/tvQ5"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="E. Classroom atmosphere:"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/rgQ4"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <RadioGroup
+            android:id="@+id/rgQ5"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintTop_toBottomOf="@id/tvQ5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <RadioButton android:text="Supportive"/>
+            <RadioButton android:text="Competitive"/>
+            <RadioButton android:text="Collaborative"/>
+        </RadioGroup>
+
+        <!-- QUESTION F -->
+        <TextView
+            android:id="@+id/tvQ6"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="F. Is the curriculum relevant to current industry standards?"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/rgQ5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <RadioGroup
+            android:id="@+id/rgQ6"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintTop_toBottomOf="@id/tvQ6"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <RadioButton android:text="Yes"/>
+            <RadioButton android:text="Somewhat"/>
+            <RadioButton android:text="No"/>
+        </RadioGroup>
+
+        <!-- SUBMIT BUTTON -->
+        <Button
+            android:id="@+id/btnSubmitSurvey"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submit Survey"
+            android:layout_marginTop="24dp"
+            app:layout_constraintTop_toBottomOf="@id/rgQ6"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
